@@ -1,3 +1,10 @@
+pt-os-ui-mods (1.10.1-1) bookworm; urgency=medium
+
+  * Name GitHub releases after their tag and add changelog notes (#102)
+  * Depend on scrot: pt-scrot needs it to take screenshots (#104)
+
+ -- pi-top <deb-maintainers@pi-top.com>  Mon, 14 Dec 2026 16:51:47 +0000
+
 pt-os-ui-mods (1.10.0-1) bookworm; urgency=medium
 
   * Allow running the changelog bump by hand
